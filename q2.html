@@ -1,1 +1,59 @@
-<!-- rewrite this document with the required content -->
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tim Berners-Lee - World Wide Web</title>
+</head>
+
+<body>
+
+    <main>
+        <h1>Tim Berners-Lee and the World Wide Web</h1>
+
+        <a href="https://en.wikipedia.org/wiki/Tim_Berners-Lee">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/8/8d/LS3_4919_%28cropped%29.jpg"
+                 alt="Portrait of Tim Berners-Lee"
+                 width="250">
+        </a>
+
+        <p>
+            Tim Berners-Lee invented the World Wide Web in 1989
+            while working at CERN. His invention made it possible
+            to share information through linked documents on the Internet.
+        </p>
+
+        <h2>The Three Main Parts of the World Wide Web</h2>
+
+        <dl>
+            <dt>HTML (HyperText Markup Language)</dt>
+            <dd>HTML is used to create and structure content on web pages.</dd>
+
+            <dt>URI (Uniform Resource Identifier)</dt>
+            <dd>A URI identifies resources on the Web, such as web pages and files.
+                A URL is a common type of URI.</dd>
+
+            <dt>HTTP (HyperText Transfer Protocol)</dt>
+            <dd>HTTP allows browsers and web servers to communicate
+                and transfer information.</dd>
+        </dl>
+    </main>
+
+    <footer>
+        <p>&copy; <x-copyright></x-copyright> My Website</p>
+    </footer>
+
+    <script>
+        class CopyrightYear extends HTMLElement {
+            connectedCallback() {
+                this.innerHTML = new Date().getFullYear();
+            }
+        }
+
+        customElements.define("x-copyright", CopyrightYear);
+    </script>
+
+</body>
+</html>
